@@ -51,3 +51,39 @@ abstract class Question implements Displayable {
         System.out.println("  (D) Strongly Disagree");
     }
 }
+
+class EIQuestion extends Question {
+    public EIQuestion(String text, boolean agreeIsFirst) {
+        super(text, agreeIsFirst);
+    }
+
+    @Override public char getTrait1() { return 'E'; }
+    @Override public char getTrait2() { return 'I'; }
+}
+
+class SNQuestion extends Question {
+    public SNQuestion(String text, boolean agreeIsFirst) {
+        super(text, agreeIsFirst);
+    }
+
+    @Override public char getTrait1() { return 'S'; }
+    @Override public char getTrait2() { return 'N'; }
+}
+
+class TFQuestion extends Question {
+    public TFQuestion(String text, boolean agreeIsFirst) {
+        super(text, agreeIsFirst);
+    }
+
+    @Override public char getTrait1() { return 'T'; }
+    @Override public char getTrait2() { return 'F'; }
+}
+
+class JPQuestion extends Question {
+    public JPQuestion(String text, boolean agreeIsFirst) {
+        super(text, agreeIsFirst);
+    }
+
+    @Override public char getTrait1() { return 'J'; }
+    @Override public char getTrait2() { return 'P'; }
+}
