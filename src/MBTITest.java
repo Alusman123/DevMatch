@@ -189,3 +189,32 @@ public class MBTITest {
         }
     }
 }
+
+case 3:
+    return new TFQuestion("You make decisions based on objective logic first.", true);
+case 7:
+    return new TFQuestion("You weigh how choices affect people's feelings.", false);
+case 11:
+    return new TFQuestion("You value fairness and consistency over harmony.", true);
+case 15:
+    return new TFQuestion("You naturally empathize when others are upset.", false);
+case 19:
+    return new TFQuestion("You critique arguments calmly and directly.", true);
+case 23:
+    return new TFQuestion("You try to keep peace and avoid hurt feelings.", false);
+case 27:
+    return new TFQuestion("You prioritize efficiency and clear criteria.", true);
+case 4:
+    return new JPQuestion("You like having a clear plan and schedule.", true);
+case 8:
+    return new JPQuestion("You prefer keeping your options open and adapting.", false);
+case 12:
+    return new JPQuestion("You finish tasks well ahead of deadlines.", true);
+case 16:
+    return new JPQuestion("You enjoy spontaneous plans and last-minute changes.", false);
+case 20:
+    return new JPQuestion("You like neat routines and settled decisions.", true);
+case 24:
+    return new JPQuestion("You often work best in bursts close to deadlines.", false);
+case 28:
+    return new JPQuestion("You feel unsettled when things are left open-ended.", true);
