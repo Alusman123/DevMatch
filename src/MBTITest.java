@@ -147,3 +147,45 @@ class TestResult implements Displayable {
         System.out.println("=================================");
     }
 }
+
+public class MBTITest {
+
+    public static Question getQuestion(int number) {
+        switch (number) {
+            case 1:
+                return new EIQuestion("You enjoy meeting new people at parties.", true);
+            case 5:
+                return new EIQuestion("You prefer to think quietly before you speak.", false);
+            case 9:
+                return new EIQuestion("You feel energized after spending time with a crowd.", true);
+            case 13:
+                return new EIQuestion("You usually wait for others to start a conversation.", false);
+            case 17:
+                return new EIQuestion("You like talking through ideas out loud.", true);
+            case 21:
+                return new EIQuestion("You need quiet alone time to recharge.", false);
+            case 25:
+                return new EIQuestion("You easily strike up chats with strangers.", true);
+            case 29:
+                return new EIQuestion("You keep your personal thoughts mostly private.", false);
+            case 2:
+                return new SNQuestion("You focus on concrete facts rather than abstract theories.", true);
+            case 6:
+                return new SNQuestion("You often daydream about future possibilities.", false);
+            case 10:
+                return new SNQuestion("You prefer step-by-step instructions over big-picture hints.", true);
+            case 14:
+                return new SNQuestion("You notice patterns and hidden meanings easily.", false);
+            case 18:
+                return new SNQuestion("You trust practical experience more than hunches.", true);
+            case 22:
+                return new SNQuestion("You enjoy exploring novel, unconventional ideas.", false);
+            case 26:
+                return new SNQuestion("You pay close attention to immediate details.", true);
+            case 30:
+                return new SNQuestion("You like imagining what could be rather than what is.", false);
+            default:
+                return null;
+        }
+    }
+}
