@@ -161,60 +161,62 @@ public class MBTITest {
             case 13:
                 return new EIQuestion("You usually wait for others to start a conversation.", false);
             case 17:
-                return new EIQuestion("You like talking through ideas out loud.", true);
+                return new EIQuestion("You prefer working in a group rather than alone.", true);
             case 21:
-                return new EIQuestion("You need quiet alone time to recharge.", false);
+                return new EIQuestion("You prefer a few deep friendships over many friends.", false);
             case 25:
-                return new EIQuestion("You easily strike up chats with strangers.", true);
+                return new EIQuestion("You like being the center of attention.", true);
             case 29:
-                return new EIQuestion("You keep your personal thoughts mostly private.", false);
+                return new EIQuestion("You prefer to let calls go to voicemail and reply later.", false);
+
             case 2:
-                return new SNQuestion("You focus on concrete facts rather than abstract theories.", true);
+                return new SNQuestion("You focus more on facts and details than on possibilities.", true);
             case 6:
-                return new SNQuestion("You often daydream about future possibilities.", false);
+                return new SNQuestion("You trust your hunches more than your experience.", false);
             case 10:
-                return new SNQuestion("You prefer step-by-step instructions over big-picture hints.", true);
+                return new SNQuestion("You prefer practical, hands-on tasks.", true);
             case 14:
-                return new SNQuestion("You notice patterns and hidden meanings easily.", false);
+                return new SNQuestion("You like figuring things out your own way instead of following steps.", false);
             case 18:
-                return new SNQuestion("You trust practical experience more than hunches.", true);
+                return new SNQuestion("You describe things literally and precisely.", true);
             case 22:
-                return new SNQuestion("You enjoy exploring novel, unconventional ideas.", false);
+                return new SNQuestion("You often think about the future more than the present.", false);
             case 26:
-                return new SNQuestion("You pay close attention to immediate details.", true);
+                return new SNQuestion("You prefer proven, familiar methods.", true);
+
+            case 3:
+                return new TFQuestion("You make decisions with logic rather than feelings.", true);
+            case 7:
+                return new TFQuestion("You value tact even if it bends the truth.", false);
+            case 11:
+                return new TFQuestion("You are more convinced by facts than by personal stories.", true);
+            case 15:
+                return new TFQuestion("You tend to take criticism personally.", false);
+            case 19:
+                return new TFQuestion("Fairness means the same rules for everyone.", true);
+            case 23:
+                return new TFQuestion("In an argument, you aim to keep the peace rather than be right.", false);
+            case 27:
+                return new TFQuestion("You would rather be seen as firm-minded than warm-hearted.", true);
             case 30:
-                return new SNQuestion("You like imagining what could be rather than what is.", false);
+                return new TFQuestion("When a friend has a problem, you listen and comfort rather than give solutions.", false);
+
+            case 4:
+                return new JPQuestion("You make plans and follow them.", true);
+            case 8:
+                return new JPQuestion("You work best under last-minute pressure.", false);
+            case 12:
+                return new JPQuestion("You keep your space neat and organized.", true);
+            case 16:
+                return new JPQuestion("You like to keep your options open.", false);
+            case 20:
+                return new JPQuestion("You prefer a fixed daily schedule.", true);
+            case 24:
+                return new JPQuestion("You rarely make to-do lists.", false);
+            case 28:
+                return new JPQuestion("You plan trips in detail.", true);
+
             default:
                 return null;
         }
     }
-}
-
-case 3:
-    return new TFQuestion("You make decisions based on objective logic first.", true);
-case 7:
-    return new TFQuestion("You weigh how choices affect people's feelings.", false);
-case 11:
-    return new TFQuestion("You value fairness and consistency over harmony.", true);
-case 15:
-    return new TFQuestion("You naturally empathize when others are upset.", false);
-case 19:
-    return new TFQuestion("You critique arguments calmly and directly.", true);
-case 23:
-    return new TFQuestion("You try to keep peace and avoid hurt feelings.", false);
-case 27:
-    return new TFQuestion("You prioritize efficiency and clear criteria.", true);
-case 4:
-    return new JPQuestion("You like having a clear plan and schedule.", true);
-case 8:
-    return new JPQuestion("You prefer keeping your options open and adapting.", false);
-case 12:
-    return new JPQuestion("You finish tasks well ahead of deadlines.", true);
-case 16:
-    return new JPQuestion("You enjoy spontaneous plans and last-minute changes.", false);
-case 20:
-    return new JPQuestion("You like neat routines and settled decisions.", true);
-case 24:
-    return new JPQuestion("You often work best in bursts close to deadlines.", false);
-case 28:
-    return new JPQuestion("You feel unsettled when things are left open-ended.", true);
