@@ -243,3 +243,14 @@ public class MBTITest {
     }
 }
 
+private static void applyAnswer(TestResult result, Question q, String choice) {
+    if (choice.equals("A")) {
+        result.addPoint(q.getAgreeTrait(), 2);
+    } else if (choice.equals("B")) {
+        result.addPoint(q.getAgreeTrait(), 1);
+    } else if (choice.equals("C")) {
+        result.addPoint(q.getDisagreeTrait(), 1);
+    } else if (choice.equals("D")) {
+        result.addPoint(q.getDisagreeTrait(), 2);
+    }
+}
