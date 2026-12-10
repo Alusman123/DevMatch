@@ -254,3 +254,32 @@ private static void applyAnswer(TestResult result, Question q, String choice) {
         result.addPoint(q.getDisagreeTrait(), 2);
     }
 }
+
+public static void main(String[] args) {
+    Scanner scanner = new Scanner(System.in);
+
+    System.out.print("Enter your name: ");
+    String name = scanner.nextLine().trim();
+    TestResult result = name.isEmpty() ? new TestResult() : new TestResult(name);
+
+    for (int num = 1; num <= 30; num++) {
+        Question q = getQuestion(num);
+        if (q == null) continue;
+        q.display();
+
+        String choice;
+        while (true) {
+            System.out.print("Answer (A/B/C/D): ");
+            choice = scanner.nextLine().trim().toUpperCase();
+            if (choice.equals("A") || choice.equals("B") || choice.equals("C") || choice.equals("D")) {
+                break;
+            }
+            System.out.println("Invalid input. Enter A, B, C, or D.");
+        }
+
+        applyAnswer(result, q, choice);
+    }
+
+    result.display();
+    scanner.close();
+}
