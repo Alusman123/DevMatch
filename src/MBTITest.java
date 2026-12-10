@@ -220,3 +220,26 @@ public class MBTITest {
                 return null;
         }
     }
+
+    public static String describe(String type) {
+    switch (type) {
+        case "ISTJ": return "Inspector - Practical, dependable, and detail-oriented.";
+        case "ISFJ": return "Protector - Warm, loyal, and attentive to others' needs.";
+        case "INFJ": return "Advocate - Insightful, principled, and purpose-driven.";
+        case "INTJ": return "Architect - Strategic, independent, and systems-minded.";
+        case "ISTP": return "Craftsman - Adaptable, hands-on, and calm under pressure.";
+        case "ISFP": return "Artist - Gentle, observant, and grounded in the moment.";
+        case "INFP": return "Mediator - Idealistic, empathetic, and guided by core values.";
+        case "INTP": return "Thinker - Analytical, curious, and drawn to abstract models.";
+        case "ESTP": return "Dynamo - Energetic, pragmatic, and quick to act.";
+        case "ESFP": return "Performer - Sociable, spontaneous, and fun-loving.";
+        case "ENFP": return "Campaigner - Imaginative, enthusiastic, and people-focused.";
+        case "ENTP": return "Debater - Inventive, quick-witted, and eager to explore possibilities.";
+        case "ESTJ": return "Supervisor - Organized, decisive, and focused on results.";
+        case "ESFJ": return "Provider - Supportive, cooperative, and community-minded.";
+        case "ENFJ": return "Teacher - Charismatic, encouraging, and skilled at guiding groups.";
+        case "ENTJ": return "Commander - Bold, structured, and natural at leading projects.";
+        default:     return "Unknown type.";
+    }
+}
+
